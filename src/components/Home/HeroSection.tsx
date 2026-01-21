@@ -24,44 +24,44 @@ const responsive = {
 const imagesMobile = [
     {
         id: 1,
-        src: "public/banner-home-promociones-enero-26-mobile.webp",
+        src: "/banner-home-promociones-enero-26-mobile.webp",
         alt: "banner-home-promociones-enero-26-mobile"
     },
     {
         id: 2,
-        src: "public/banner-home-hiliux-srx-mobile.webp",
+        src: "/banner-home-hiliux-srx-mobile.webp",
         alt: "banner-home-hiliux-srx-mobile"
     },
     {
         id: 3,
-        src: "public/banner-home-hibridoelectrico-mobile.webp",
+        src: "/banner-home-hibridoelectrico-mobile.webp",
         alt: "banner-home-hibridoelectrico-mobile"
     },
     {
         id: 4,
-        src: "public/banner-home-takata-mobile.webp",
+        src: "/banner-home-takata-mobile.webp",
         alt: "banner-home-takata-mobile"
     },
 ]
 const imagesDesktop = [
     {
         id: 1,
-        src: "public/banner-home-promociones-enero-26-desktop.webp",
+        src: "/banner-home-promociones-enero-26-desktop.webp",
         alt: "banner-home-promociones-enero-26-desktop"
     },
     {
         id: 2,
-        src: "public/banner-home-hiliux-srx-desktop.webp",
+        src: "/banner-home-hiliux-srx-desktop.webp",
         alt: "banner-home-hiliux-srx-desktop-d"
     },
     {
         id: 3,
-        src: "public/banner-home-hibridoelectrico-desktop.webp",
+        src: "/banner-home-hibridoelectrico-desktop.webp",
         alt: "banner-home-hibridoelectrico-desktop"
     },
     {
         id: 4,
-        src: "public/banner-home-takata-desktop.webp",
+        src: "/banner-home-takata-desktop.webp",
         alt: "banner-home-takata-desktop-d"
     },
 ]

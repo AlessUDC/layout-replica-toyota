@@ -131,7 +131,7 @@ const Footer: React.FC = () => {
                     {/* Logo - Order 1 on desktop */}
                     <div className="lg:order-1 py-6 flex justify-center lg:w-48 border-t border-zinc-700 pt-7 lg:pb-0 lg:border-none">
                         <img
-                            src="public/logo-toyota-footer.png"
+                            src="/logo-toyota-footer.png"
                             alt="Toyota"
                             width="221"
                             height="36"

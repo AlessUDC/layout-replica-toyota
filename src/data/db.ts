@@ -4,7 +4,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 1,
         name: "Toyota 4Runner",
-        image: "public/img/01-thumb-4runner_0.webp",
+        image: "/img/01-thumb-4runner_0.webp",
         priceUSD: "74990",
         pricePEN: "273263.56",
         maintenance: "706.43",
@@ -18,7 +18,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 2,
         name: "Toyota Agya",
-        image: "public/img/02-agya2024.png",
+        image: "/img/02-agya2024.png",
         priceUSD: "12360",
         pricePEN: "46597.2",
         maintenance: "577.91",
@@ -32,7 +32,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 3,
         name: "Toyota Avanza",
-        image: "public/img/03-toyota-avanza.png",
+        image: "/img/03-toyota-avanza.png",
         priceUSD: "19560",
         pricePEN: "73741.2",
         maintenance: "561.09",
@@ -46,7 +46,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 4,
         name: "Toyota Corolla",
-        image: "public/img/04-corolla-SD.png",
+        image: "/img/04-corolla-SD.png",
         priceUSD: "28990",
         pricePEN: "109292.3",
         maintenance: "563.03",
@@ -60,7 +60,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 5,
         name: "Toyota Corolla Cross",
-        image: "public/img/05-corolla-cross-lista-thumb.webp",
+        image: "/img/05-corolla-cross-lista-thumb.webp",
         priceUSD: "26140",
         pricePEN: "98547.8",
         maintenance: "545.94",
@@ -74,7 +74,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 6,
         name: "Toyota Fortuner",
-        image: "public/img/06-camioneta-toyota-fortuner.webp",
+        image: "/img/06-camioneta-toyota-fortuner.webp",
         priceUSD: "47490",
         pricePEN: "179037.3",
         maintenance: "704.62",
@@ -88,7 +88,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 7,
         name: "Toyota Hiace",
-        image: "public/img/07-toyota-hiace-color-blanco.webp",
+        image: "/img/07-toyota-hiace-color-blanco.webp",
         priceUSD: "50490",
         pricePEN: "190347.3",
         maintenance: "895.05",
@@ -102,7 +102,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 8,
         name: "Toyota Hilux",
-        image: "public/img/08-camioneta-toyota-hilux-color-rojo.webp",
+        image: "/img/08-camioneta-toyota-hilux-color-rojo.webp",
         priceUSD: "31500",
         pricePEN: "118755",
         maintenance: "805.51",
@@ -116,7 +116,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 9,
         name: "Toyota Land Cruiser Prado",
-        image: "public/img/09-camioneta-land-cruiser-prado.webp",
+        image: "/img/09-camioneta-land-cruiser-prado.webp",
         priceUSD: "71400",
         pricePEN: "269178",
         maintenance: "586.31",
@@ -130,7 +130,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 10,
         name: "Toyota Raize",
-        image: "public/img/10-camioneta-toyota-raize.webp",
+        image: "/img/10-camioneta-toyota-raize.webp",
         priceUSD: "16830",
         pricePEN: "63449.1",
         maintenance: "573.13",
@@ -144,7 +144,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 11,
         name: "Toyota Rav4",
-        image: "public/img/11-camioneta-toyota-rav4.webp",
+        image: "/img/11-camioneta-toyota-rav4.webp",
         priceUSD: "32780",
         pricePEN: "123580.6",
         maintenance: "707.16",
@@ -158,7 +158,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 12,
         name: "Toyota Rush",
-        image: "public/img/12-toyota-rush.webp",
+        image: "/img/12-toyota-rush.webp",
         priceUSD: "23290",
         pricePEN: "87803.3",
         maintenance: "601.51",
@@ -172,7 +172,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 13,
         name: "Toyota Yaris Cross",
-        image: "public/img/13-YarisCross.webp",
+        image: "/img/13-YarisCross.webp",
         priceUSD: "23590",
         pricePEN: "88934.3",
         maintenance: "648.50",
@@ -186,7 +186,7 @@ export const dbToyotaCars: ToyotaCar[] = [
     {
         id: 14,
         name: "Toyota Yaris Sedan",
-        image: "public/img/14-toyota-yaris-sedan.webp",
+        image: "/img/14-toyota-yaris-sedan.webp",
         priceUSD: "17860",
         pricePEN: "67332.2",
         maintenance: "544.73",

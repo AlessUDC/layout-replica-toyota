@@ -2,38 +2,38 @@ const announcementBannerImages = [
     // Mobile images (IDs 1-3)
     {
         id: 1,
-        image: "public/img-announcementBanner/mobile/bloque-home-banner-alerta-mobile.webp",
+        image: "/img-announcementBanner/mobile/bloque-home-banner-alerta-mobile.webp",
         alt: "bloque-home-banner-alerta-mobile",
         viewport: "mobile"
     },
     {
         id: 2,
-        image: "public/img-announcementBanner/mobile/banner-mundo-toyota-m.webp",
+        image: "/img-announcementBanner/mobile/banner-mundo-toyota-m.webp",
         alt: "banner-mundo-toyota-m",
         viewport: "mobile"
     },
     {
         id: 3,
-        image: "public/img-announcementBanner/mobile/banner-home-seguro-mobile.webp",
+        image: "/img-announcementBanner/mobile/banner-home-seguro-mobile.webp",
         alt: "banner-home-seguro-mobile",
         viewport: "mobile"
     },
     // Desktop images (IDs 4-6)
     {
         id: 4,
-        image: "public/img-announcementBanner/desktop/bloque-home-banner-alerta-desktop.webp",
+        image: "/img-announcementBanner/desktop/bloque-home-banner-alerta-desktop.webp",
         alt: "bloque-home-banner-alerta-desktop",
         viewport: "desktop"
     },
     {
         id: 5,
-        image: "public/img-announcementBanner/desktop/banner-mundo-toyota-d.webp",
+        image: "/img-announcementBanner/desktop/banner-mundo-toyota-d.webp",
         alt: "banner-mundo-toyota-d",
         viewport: "desktop"
     },
     {
         id: 6,
-        image: "public/img-announcementBanner/desktop/banner-home-seguro-desktop.webp",
+        image: "/img-announcementBanner/desktop/banner-home-seguro-desktop.webp",
         alt: "banner-home-seguro-desktop",
         viewport: "desktop"
     }
@@ -65,7 +65,7 @@ export default function AnnouncementBanner() {
                                     </h3>
                                     <div>
                                         <div className="w-4/5 pb-2 lg:w-full">
-                                            <img src="public/img-announcementBanner/beyond-zero.png" alt="beyond-zero" />
+                                            <img src="/img-announcementBanner/beyond-zero.png" alt="beyond-zero" />
                                         </div>
                                         <div>
                                             <p className="text-white text-sm xl:text-base 2xl:text-lg mb-5 lg:mb-6">
@@ -136,7 +136,7 @@ export default function AnnouncementBanner() {
                                     </h3>
                                     <div className="flex flex-col">
                                         <div className="w-4/5 pb-2 lg:w-full">
-                                            <img src="public/img-announcementBanner/beyond-zero.png" alt="beyond-zero" />
+                                            <img src="/img-announcementBanner/beyond-zero.png" alt="beyond-zero" />
                                         </div>
                                         <div>
                                             <p className="text-white text-sm xl:text-base 2xl:text-lg mb-5 lg:mb-6">
